@@ -18,4 +18,4 @@ The starting point for the application is ns `game.start`. It loads `resources/a
  :first-screen :game.screens.main}
 ```
 
-Continue with [screens](https://github.com/damn/Cyber-Dungeon-Quest/wiki/Screens).
+Continue with [screens overview](https://github.com/damn/Cyber-Dungeon-Quest/wiki/Screens-Overview).
