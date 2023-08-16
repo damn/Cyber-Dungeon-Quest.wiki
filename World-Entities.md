@@ -12,7 +12,9 @@ They are created with `x.db/create-entity!` and consists of `components`.
 
 ## Image
 
-## Animation
+## :animation
+
+Value: gdl.graphics.animation/Animation
 
 ## Skills
 
