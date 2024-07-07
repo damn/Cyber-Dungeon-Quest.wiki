@@ -1,5 +1,7 @@
 # Entity Components 
 
+TODO: Check what modifiers/effects/behavioural trigers possible for each component.
+
 ## :entity/position (TODO link src)
 * Obligatory
 * Data: Vector of two floats
