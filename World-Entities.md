@@ -1,6 +1,7 @@
 # Entity Components 
 
 TODO: Check what modifiers/effects/behavioural trigers possible for each component.
+TODO: define a ns for each and require attribute doc ... 
 
 ## :entity/position (TODO link src)
 * Obligatory
@@ -90,3 +91,4 @@ TODO: Check what modifiers/effects/behavioural trigers possible for each compone
 
 ## shout ?
 
+## :entity/click-distance-tiles
